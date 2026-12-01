@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marty O'Donnell | Music & Legacy</title><style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#15233a;--ink:#eef5ff;--muted:#aabbd4;--cyan:#5de1e6;--gold:#e9c46a;--line:#263954}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 70% 0%,#18304c 0,#080d18 48%);color:var(--ink);font-family:Segoe UI,Arial,sans-serif;line-height:1.65}
+header{padding:22px clamp(18px,5vw,72px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);font-size:.9rem}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover,nav a[aria-current=page]{color:var(--cyan)}
+main{max-width:1100px;margin:auto;padding:clamp(24px,5vw,64px) 22px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,7vw,5.5rem);line-height:1.02;margin:.2em 0 .25em;letter-spacing:-.04em}
+h2{font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.15;margin-top:0}
+p{color:var(--muted);max-width:70ch}
+.hero p{font-size:1.12rem}
+.art{width:100%;border:1px solid #2b4969;border-radius:18px;box-shadow:0 24px 70px #0008}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 17px;border-radius:8px;text-decoration:none;font-weight:800;border:1px solid var(--cyan);color:#07121b;background:var(--cyan)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+section{margin-top:64px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);padding:22px;border-radius:14px}
+.card h3{margin:.1em 0 .5em}
+.card p{margin-bottom:0}
+.timeline{border-left:2px solid var(--cyan);padding-left:24px;margin-left:8px}
+.timeline article{position:relative;margin:0 0 28px}
+.timeline article:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);left:-30px;top:9px}
+.year{color:var(--gold);font-weight:800;letter-spacing:.08em}
+.tracklist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;counter-reset:track}
+.track{counter-increment:track;display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.track:before{content:counter(track,decimal-leading-zero);color:var(--cyan);font-weight:800;font-size:1.15rem}
+.note{font-size:.9rem;border-left:3px solid var(--gold);padding:12px 16px;background:#131b29;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.tracklist{grid-template-columns:1fr}header{align-items:flex-start}}
+</style></head>
+<body><header><div class="brand">Composer • Sound designer</div><nav><a href="index.html" aria-current="page">Home</a><a href="history.html">History</a><a href="songs.html">Music</a></nav></header>
+<main><div class="hero"><div><div class="eyebrow">A tribute to game music</div><h1>Marty<br>O'Donnell</h1><p>Celebrating the composer and audio director whose memorable orchestral themes helped define the sound of iconic video game worlds.</p><div class="actions"><a class="btn" href="history.html">Explore his story</a><a class="btn alt" href="songs.html">Discover the music</a></div></div><img class="art" src="marty-music-art.svg" alt="Original abstract artwork inspired by orchestral game music, with a ringed planet and musical waveform"></div>
+<section><div class="eyebrow">The sound of a universe</div><h2>Music that becomes part of the adventure</h2><div class="cards"><article class="card"><h3>Orchestral scale</h3><p>Choirs, strings, percussion, and bold themes give game worlds a cinematic sense of scale.</p></article><article class="card"><h3>Memorable motifs</h3><p>Distinct musical ideas return at key moments, connecting players to the story and setting.</p></article><article class="card"><h3>Audio storytelling</h3><p>Music and sound design work together to build atmosphere, tension, and emotion.</p></article></div></section>
+<section><p class="note">This student tribute site uses original local artwork and text. It does not include external scripts, remote images, or links to content delivery networks.</p></section></main><footer>MusicSite • A small tribute to Marty O'Donnell</footer></body></html>
